@@ -57,7 +57,7 @@ enum Mode {
 
 fn main() -> ExitCode {
     report!(
-        "{PROGRAM} {VERSION} - {}\nCopyright (c) 2026 {AUTHORS}\n",
+        "{PROGRAM} {VERSION} - {}\nCopyright (c) 2026-2027 {AUTHORS}\n",
         DESCRIPTION.trim_end_matches('.')
     );
 

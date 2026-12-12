@@ -1,10 +1,10 @@
 [package]
 name = "gasfmt"
-version = "0.1.2"
+version = "0.1.3-alpha"
 authors = ["Marco Ivaldi <raptor@0xdeadbeef.info>"]
 edition = "2024"
 rust-version = "1.88"
-description = "Formatter for GNU assembler (GAS) sources."
+description = "Formatter for GNU assembler (GAS) source code."
 homepage = "https://0xdeadbeef.info/"
 repository = "https://github.com/0xdea/gasfmt"
 documentation = "https://docs.rs/gasfmt"

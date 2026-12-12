@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**gasfmt** is a formatter for GNU assembler (GAS) sources (CLI + library). It targets the ARM64 dialect accepted by gas and clang only: `//` comments, and sources run through the C preprocessor (`.S` files). Other architectures and comment styles (`@`, `;`, mid-line `#`) are out of scope.
+**gasfmt** is a formatter for GNU assembler (GAS) source code (CLI + library). It targets the ARM64 dialect accepted by gas and clang only: `//` comments, and sources run through the C preprocessor (`.S` files). Other architectures and comment styles (`@`, `;`, mid-line `#`) are out of scope.
 
 The README's **Features** and **Limitations** sections are the specification of the output style. Keep them in sync with any behavior change.
 
